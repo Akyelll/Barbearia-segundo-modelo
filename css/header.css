@@ -1,0 +1,165 @@
+/* ==========================
+   HEADER
+========================== */
+
+.header {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    background: rgba(8, 21, 35, 0.92);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid var(--border);
+
+    transition: .3s ease;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.header .container {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    min-height: 80px;
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-weight: 700;
+
+    color: var(--text);
+}
+
+.logo img {
+
+    width: 42px;
+
+    height: 42px;
+
+    object-fit: contain;
+}
+
+.logo span {
+
+    font-size: 1.2rem;
+
+    letter-spacing: .5px;
+}
+
+/* ==========================
+   MENU
+========================== */
+
+.nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+.nav a {
+
+    color: var(--text);
+
+    font-size: .95rem;
+
+    font-weight: 500;
+
+    position: relative;
+
+    transition: .3s;
+}
+
+.nav a:hover {
+
+    color: var(--primary);
+}
+
+/* Linha dourada animada */
+
+.nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--primary);
+
+    transition: .3s;
+}
+
+.nav a:hover::after {
+
+    width: 100%;
+}
+
+/* ==========================
+   LINK ATIVO
+========================== */
+
+.nav a.active {
+
+    color: var(--primary);
+}
+
+.nav a.active::after {
+
+    width: 100%;
+}
+
+/* ==========================
+   BOTÃO HEADER
+========================== */
+
+.header .btn-primary {
+
+    padding: 12px 24px;
+
+    font-size: .95rem;
+}
+
+/* ==========================
+   EFEITO SCROLL
+========================== */
+
+.header.scrolled {
+
+    background: rgba(8, 21, 35, 0.97);
+
+    box-shadow:
+
+        0 8px 25px rgba(0,0,0,.25);
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menegueti Club | Assinatura</title>
+
+    <link rel="icon" href="imagens/logo.ico">
+
+    <!-- CSS base -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/map.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- HEADER -->
+<!-- ========================= -->
+
+<header class="header">
+    <div class="container">
+
+        <div class="logo">
+            <img src="imagens/logo.ico" alt="Logo">
+            <span>Menegueti Club</span>
+        </div>
+
+        <nav class="nav">
+            <a href="#assinatura">Assinatura</a>
+            <a href="#localizacao">Localização</a>
+        </nav>
+
+<a href="#assinatura">Assinatura</a>
+
+    </div>
+</header>
+
+<!-- ========================= -->
+<!-- ASSINATURA -->
+<!-- ========================= -->
+
+<section id="assinatura" class="signup-section">
+
+    <div class="container signup-grid">
+
+        <div class="signup-image">
+            <img src="imagens/barbeiro.webp" alt="Barbeiro">
+        </div>
+
+        <div class="signup-form-box">
+
+            <h2>Finalize sua assinatura</h2>
+            <p>Preencha os dados para contato</p>
+
+            <form id="signup-form">
+
+                <input type="text" name="name" placeholder="Nome completo" required>
+                <input type="tel" name="phone" placeholder="WhatsApp" required>
+                <input type="email" name="email" placeholder="E-mail" required>
+
+                <select name="plan" required>
+                    <option value="">Selecione o plano</option>
+                    <option value="Cabelo Ilimitado">Cabelo Ilimitado</option>
+                    <option value="Executivo">Executivo</option>
+                    <option value="Combo Completo">Combo Completo</option>
+                </select>
+
+                <textarea name="message" placeholder="Observações"></textarea>
+
+                <button type="submit" class="btn-primary">
+                    Assinar Agora
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- LOCALIZAÇÃO -->
+<!-- ========================= -->
+<section id="localizacao">
+    <div class="container">
+
+        <div class="section-title">
+            <span>Localização</span>
+            <h2>Venha nos visitar</h2>
+        </div>
+
+        <div class="localizacao-card">
+
+            <div class="localizacao-info">
+                <h3>Menegueti Club</h3>
+
+                <p><strong>Endereço:</strong> Rua Exemplo, 123</p>
+                <p><strong>Telefone:</strong> (41) 99146-7194</p>
+                <p><strong>Horário:</strong> Seg - Sáb</p>
+
+            </div>
+
+            <div class="map-wrapper">
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps?q=-25.49413411787758,-49.15152951041352&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <!-- AGORA É BOTÃO PADRÃO DO SITE -->
+                <a
+                    href="https://www.google.com/maps?q=-25.49413411787758,-49.15152951041352"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-primary map-tip">
+
+                    Clique no mapa para visualizar melhor
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <img src="imagens/logo.ico" alt="Logo">
+
+        <h3>Menegueti Club</h3>
+
+        <p>(41) 99146-7194</p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

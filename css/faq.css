@@ -1,0 +1,35 @@
+.faq-list {
+
+    max-width: 900px;
+
+    margin: auto;
+}
+
+details {
+
+    background: var(--surface);
+
+    margin-bottom: 15px;
+
+    border-radius: 14px;
+
+    border: 1px solid var(--border);
+
+    overflow: hidden;
+}
+
+summary {
+
+    padding: 20px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+details p {
+
+    padding: 0 20px 20px;
+
+    color: var(--text-muted);
+}

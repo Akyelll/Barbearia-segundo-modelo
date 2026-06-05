@@ -1,0 +1,112 @@
+/* ==========================
+   GALERIA
+========================== */
+.galeria{
+    padding:120px 0;
+    overflow:hidden;
+    position:relative;
+    text-align:center;
+}
+.galeria h2{ font-size:3rem; margin-bottom:15px; line-height:1.1; }
+.galeria p{
+    max-width:800px;
+    margin:0 auto 50px;
+    color:var(--text-muted);
+    line-height:1.8;
+    padding:0 20px;
+}
+
+.linha-divisoria{
+    width:120px; height:3px;
+    background:var(--primary);
+    margin:0 auto 25px;
+}
+
+/* CONTAINER */
+.galeria-container{
+    position:relative;
+    width:100%;
+    overflow:hidden;
+}
+
+/* TRACK — agora COM gap real */
+.galeria-imagens{
+    display:flex;
+    gap:32px;                  /* respiro entre as imagens */
+    will-change:transform;
+    align-items:center;
+    padding-left:calc((100% - 380px) / 2);   /* centraliza o slide ativo */
+    padding-right:calc((100% - 380px) / 2);
+    box-sizing:border-box;
+}
+
+/* SLIDES */
+.galeria-imagens img{
+    width:380px;
+    height:520px;
+    flex-shrink:0;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    transition:transform .4s ease, box-shadow .4s ease;
+}
+.galeria-imagens img:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 25px 50px rgba(0,0,0,.35);
+}
+
+/* FADE LATERAL */
+.galeria-container::before,
+.galeria-container::after{
+    content:"";
+    position:absolute; top:0;
+    width:180px; height:100%;
+    z-index:8; pointer-events:none;
+}
+.galeria-container::before{ left:0;  background:linear-gradient(to right, var(--background), transparent); }
+.galeria-container::after { right:0; background:linear-gradient(to left,  var(--background), transparent); }
+
+/* BOTÕES */
+.galeria-btn{
+    position:absolute; top:50%;
+    transform:translateY(-50%);
+    width:55px; height:55px;
+    border-radius:50%;
+    border:1px solid rgba(212,175,55,.25);
+    background:rgba(5,15,35,.9);
+    color:var(--primary);
+    cursor:pointer; z-index:15;
+    display:flex; align-items:center; justify-content:center;
+}
+.galeria-btn.prev{ left:20px; }
+.galeria-btn.next{ right:20px; }
+
+/* ==========================
+   MOBILE
+========================== */
+@media (max-width: 768px){
+    .galeria{ padding:80px 0; }
+    .galeria h2{ font-size:2.2rem; }
+
+    .galeria-container::before,
+    .galeria-container::after{ display:none; }
+
+    .galeria-imagens{
+        gap:16px;
+        /* recentraliza usando a largura mobile do slide */
+        padding-left:calc((100% - 88vw) / 2);
+        padding-right:calc((100% - 88vw) / 2);
+    }
+
+    .galeria-imagens img{
+        width:88vw;            /* nunca 100vw — evita scroll lateral e mostra um “espia” do vizinho */
+        max-width:420px;
+        height:60vw;
+        max-height:480px;
+        border-radius:14px;
+    }
+
+    .galeria-btn{ width:42px; height:42px; }
+    .galeria-btn.prev{ left:8px; }
+    .galeria-btn.next{ right:8px; }
+}

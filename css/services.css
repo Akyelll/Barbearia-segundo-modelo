@@ -1,0 +1,40 @@
+.services-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+}
+
+.services-grid article {
+
+    background: var(--surface);
+
+    border-radius: var(--radius);
+
+    overflow: hidden;
+
+    transition: .3s;
+}
+
+.services-grid article:hover {
+
+    transform: translateY(-8px);
+}
+
+.services-grid img {
+
+    height: 280px;
+
+    width: 100%;
+
+    object-fit: cover;
+}
+
+.services-grid h3 {
+
+    text-align: center;
+
+    padding: 20px;
+}

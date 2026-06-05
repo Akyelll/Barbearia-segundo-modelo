@@ -1,0 +1,23 @@
+.whatsapp-button {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 70px;
+
+    height: 70px;
+
+    z-index: 9999;
+
+    animation: pulse 2s infinite;
+}
+
+.whatsapp-button img {
+
+    width: 100%;
+
+    height: 100%;
+}

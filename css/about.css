@@ -1,0 +1,46 @@
+.about-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    min-height: 70vh;
+}
+
+/* TEXTO */
+.about-grid > div:first-child {
+    flex: 1;
+}
+
+/* IMAGEM */
+.about-grid > div:last-child {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* IMAGEM respeitando o design atual */
+.about-grid img {
+    width: 100%;
+    height: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 16px;
+
+    /* mantém padrão visual do resto do site */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+.section-tag {
+    color: var(--primary);
+}
+@media (max-width: 768px) {
+    .about-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-grid img {
+        max-height: 400px;
+        width: 100%;
+    }
+}

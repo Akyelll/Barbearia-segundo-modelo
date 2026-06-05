@@ -1,0 +1,76 @@
+@media (max-width: 992px) {
+
+    .about-grid,
+    .plans-grid,
+    .services-grid,
+    .gallery-grid,
+    .clients-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+
+        text-align: center;
+
+        margin: auto;
+    }
+
+    .hero-actions {
+
+        justify-content: center;
+    }
+
+    .about-grid {
+
+        gap: 40px;
+    }
+
+    .cta-overlay h2 {
+
+        font-size: 2rem;
+    }
+
+    .nav {
+
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+
+    section {
+
+        padding: 70px 0;
+    }
+
+    .hero {
+
+        height: 90vh;
+    }
+
+    .hero h1 {
+
+        font-size: 3rem;
+    }
+
+    .hero p {
+
+        font-size: 1rem;
+    }
+
+    .header .btn-primary {
+
+        display: none;
+    }
+
+    .gallery-grid img {
+
+        height: 240px;
+    }
+
+    .clients-grid img {
+
+        height: 320px;
+    }
+}
