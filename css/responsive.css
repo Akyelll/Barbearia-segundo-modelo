@@ -51,7 +51,8 @@
 
     .hero h1 {
 
-        font-size: 3rem;
+        /* Reduzido para melhorar leitura em telas pequenas */
+        font-size: 2.4rem;
     }
 
     .hero p {
@@ -69,8 +70,25 @@
         height: 240px;
     }
 
+    /* Ajuste para evitar imagens ovaladas em mobile: garantir proporção quadrada */
     .clients-grid img {
+        height: auto;
+        max-width: 100%;
+        display: block;
+    }
 
-        height: 320px;
+    /* Força dimensões quadradas para as fotos dos clientes em telas pequenas */
+    .client-card img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Garante que o ícone/ logo do footer fique centralizado em mobile */
+    .footer-brand img {
+        display: block;
+        margin: 0 auto 10px;
     }
 }
